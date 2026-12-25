@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "terminals": [
     {
       "terminal": "Dahej",
@@ -46,7 +46,7 @@
     }
   },
   "henry_hub": {
-    "henry_hub_usd_mmbtu": 3.142,
+    "henry_hub_usd_mmbtu": 3.444,
     "period": "2026-12-24",
     "source": "yfinance NG=F (Henry Hub futures)"
   },
