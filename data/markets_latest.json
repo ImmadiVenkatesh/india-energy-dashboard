@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "latest": {
-    "nifty50": 25280.400390625,
-    "nifty_it": 31582.5,
-    "gold_mcx": 3651.5,
-    "sensex": 82179.203125,
-    "inr_usd": 92.93000030517578
+    "nifty50": 25329.900390625,
+    "nifty_it": 31674.55078125,
+    "gold_mcx": 3613.0,
+    "inr_usd": 93.3949966430664,
+    "sensex": 82331.8671875
   },
-  "inr_per_usd": 0.0108,
+  "inr_per_usd": 0.0107,
   "daily_returns_pct": {
-    "nifty50": -0.962,
-    "nifty_it": -2.382,
-    "gold_mcx": 0.909,
-    "inr_usd": 0.0,
-    "sensex": -0.948
+    "nifty50": 0.196,
+    "nifty_it": 0.291,
+    "gold_mcx": -0.924,
+    "inr_usd": 0.5,
+    "sensex": 0.186
   }
 }
