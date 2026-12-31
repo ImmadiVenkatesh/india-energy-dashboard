@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "terminals": [
     {
       "terminal": "Dahej",
@@ -45,11 +45,7 @@
       "note": "Low utilization due to missing Bangalore pipeline link"
     }
   },
-  "henry_hub": {
-    "henry_hub_usd_mmbtu": 2.736,
-    "period": "2026-12-30",
-    "source": "yfinance NG=F (Henry Hub futures)"
-  },
+  "henry_hub": null,
   "jkm_spot": null,
   "ppac_monthly_import": {
     "month": "Mar-2025",

@@ -1,30 +1,30 @@
 {
   "crude_benchmarks": {
-    "updated_at": "2026-12-30T07:31:13Z",
+    "updated_at": "2026-12-31T07:35:30Z",
     "status": "ok"
   },
   "fuel_prices": {
-    "updated_at": "2026-12-30T07:31:19Z",
+    "updated_at": "2026-12-31T07:35:35Z",
     "status": "ok"
   },
   "private_omc": {
-    "updated_at": "2026-12-30T07:34:17Z",
+    "updated_at": "2026-12-31T07:38:33Z",
     "status": "ok"
   },
   "spr_isprl": {
-    "updated_at": "2026-12-30T07:34:21Z",
+    "updated_at": "2026-12-31T07:38:37Z",
     "status": "ok"
   },
   "lng_data": {
-    "updated_at": "2026-12-30T07:35:33Z",
+    "updated_at": "2026-12-31T07:39:48Z",
     "status": "ok"
   },
   "markets": {
-    "updated_at": "2026-12-30T07:31:14Z",
+    "updated_at": "2026-12-31T07:35:31Z",
     "status": "ok"
   },
   "attribution": {
-    "updated_at": "2026-12-30T07:35:35Z",
+    "updated_at": "2026-12-31T07:39:50Z",
     "status": "error"
   }
 }
